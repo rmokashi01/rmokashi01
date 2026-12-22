@@ -1,240 +1,158 @@
-<!--
-  README.md for GitHub Profile — Rehan Mokashi (rmokashi01)
-  Last updated: April 2025 (based on latest resume)
-  Copy this entire file into your `rmokashi01` repository.
--->
+# Rehan I. Mokashi
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/4695d3b5-f477-4deb-a764-8a7a7301b9cc" 
-       alt="Rehan Mokashi" 
-       width="250" 
-       height="250" 
-       style="border-radius:50%;"/>
-</p>
+**M.Tech (CSE) student and Teaching Assistant at Government College of Engineering, Karad, India**
 
-<h1 align="center">👋 Hey, I'm <span style="color:#0E5484">Rehan Mokashi</span></h1>
+I work on health signals from wearables, deep learning and LLM security, with a background in embedded systems.
 
-<h3 align="center">M.Tech CSE Student |  Full Stack & Embedded - IoT Developer | Academic Researcher & Writer</h3>
+[Email](mailto:rehanmokashi786@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rehan-i-mokashi-7b32472a2/) · [Google Scholar](https://scholar.google.co.in/citations?hl=en&user=Ps-ZfJkAAAAJ) · [ORCID](https://orcid.org/0009-0008-7114-573X) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=60559933500) · [Portfolio](https://rmokashi01.github.io/rehan-portfolio/) · [LeetCode](https://leetcode.com/u/rmokashi01/)
 
-<p align="center">
-  <a href="mailto:rehanmokashi786@gmail.com">✉️ Email</a> •
-  <a href="https://www.linkedin.com/in/rehan-mokashi-7b32472a2/">🔗 LinkedIn</a> •
-  <a href="https://github.com/rmokashi01">🐙 GitHub</a> •
-  <a href="https://rmokashi01.github.io/rehan-portfolio/">🌐 Portfolio</a> •
-  <a href="https://leetcode.com/u/rmokashi01/">🟠 LeetCode</a> •
-  <!-- UPDATE: Replace with your actual resume link -->
-  <a href="https://drive.google.com/file/d/1k8zbXmcWzO74qaTYAFANQTRSXke3JNaK/view?usp=sharing">📄 Résumé</a>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rmokashi01&style=flat&label=Profile+Views&color=0E5484" alt="views"/>
-  <a href="https://github.com/rmokashi01?tab=followers">
-    <img src="https://img.shields.io/github/followers/rmokashi01?label=Followers&style=flat&color=0E5484"/>
-  </a>
-  <img src="https://img.shields.io/badge/Embedded-Developer-00599C?style=flat&logo=c"/> 
-  <img src="https://img.shields.io/badge/Full_Stack-Developer-3776AB?style=flat&logo=python"/> 
-  <img src="https://img.shields.io/badge/Technical-Writer-008080?style=flat&logo=latex"/> 
-  <img src="https://img.shields.io/badge/Open_to-collaborate on innovative projects-0E5484?style=flat"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ppg-breathing-dark.svg">
+  <img src="assets/ppg-breathing-light.svg" width="100%" alt="Thirty seconds of a pulse signal from a hospital recording. Below it, the breathing recovered from that signal closely follows the breathing measured at the bedside.">
+</picture>
 
----
+<sub>Real data: 30 seconds of recording 12 from the <a href="https://physionet.org/content/bidmc/1.0.0/">BIDMC dataset</a>, one of the clearest examples, kept out of training. The breathing was recovered by <a href="https://github.com/rmokashi01/BreathScope">BreathScope</a>, my dissertation project.</sub>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0E5484&center=true&vCenter=true&width=750&lines=Embedded+%2F+IoT+systems+with+clean+C%2FC%2B%2B+architecture;Machine+Learning+%26+Computer+Vision+research;Authoring+award-winning+IEEE+publications;Bridging+hardware+and+software+for+real-world+impact" alt="typing" />
-</p>
+## About me
 
----
+I am in the final year of my M.Tech in Computer Science and Engineering, first in my batch with a CGPA of 8.93. I also run lab sessions as a Teaching Assistant in the Department of Information Technology.
 
-## 🧭 About Me
+My research has two lines:
 
-I'm an M.Tech student in Computer Science & Engineering at Government College of Engineering, Karad, with a strong foundation in embedded systems, IoT, and machine learning. My work bridges hardware and software, and I’m passionate about clear documentation and academic publishing.
+- **Health signals from wearables.** A smartwatch or finger clip already records the pulse as an optical signal (PPG). My dissertation recovers breathing from that signal and uses pulse and breathing together to detect stress. My guide is Dr. Sanjeev J. Wagh.
+- **Security of large language models.** With a team at RV University, Bengaluru, I built MSPVRF, which protects self-hosted models from prompt injection without retraining them.
 
-* 🎓 **M.Tech CSE** — Government College of Engineering, Karad (Pursuing, Sem1 SPI: **9.2/10**)
-* 🎓 **B.Tech CSE** — Annasaheb Dange College of Engineering & Technology (CGPA: **8.84/10**)
-* 🏅 **Best Research Paper Awards** — ICRTET 2026 (DYP Group) & VIVIBHA IIM Jammu
-* 📄 **Published Researcher** — 6+ papers in IEEE and international journals (ML/IoT applications)
-* 🛠️ **Technical Interests** — Embedded firmware, AI on edge devices, full‑stack development, and tech writing
-* 🎯 **Career Goal** — Roles that combine embedded systems, AI, and academic/technical editing
+My background is in embedded systems: C, Linux and microcontrollers at Emertxe, an internship with Microchip, and robotics with IIT Bombay's e-Yantra programme.
 
----
+## Research
 
-## 🧰 Tech Stack & Tools
+### [BreathScope](https://github.com/rmokashi01/BreathScope): breathing and stress from a pulse signal
 
-**Programming Languages:**  
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?logo=postgresql&logoColor=white)
+*M.Tech dissertation · Python, PyTorch, NumPy, Streamlit*
 
-**Hardware & Embedded:**  
-![ESP32](https://img.shields.io/badge/ESP32-000000?logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?logo=stmicroelectronics&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white)
-![RTOS](https://img.shields.io/badge/RTOS-004482?logo=freertos&logoColor=white)
+- Runs four breathing-extraction methods on the same recording: three published ones and a quality-aware encoder-decoder network that I propose.
+- Every learned breathing model is trained on one dataset (BIDMC) and tested on two it has never seen (CapnoBase and WESAD).
+- On CapnoBase, the proposed network follows the breathing waveform most closely: median correlation 0.58, against 0.51 and 0.35 for the published methods that give a waveform.
+- Stress detection from wrist sensors reaches 90.2% accuracy on WESAD, tested on participants left out of training.
+- The repository also reports where it falls short. For breathing rate, a classical method is still more accurate on the windows it answers.
 
-**Frameworks & Libraries:**  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8-00FFFF?logo=darkreader&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)
+### MSPVRF: a prompt-injection defence for self-hosted LLMs
 
-**Cloud & Tools:**  
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?logo=eclipsemosquitto&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+*Research internship, RV University, Bengaluru · guide: Dr. Sarasvathi V.*
 
-**Academic & Publishing Tools:**  
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
-![Overleaf](https://img.shields.io/badge/Overleaf-47A141?logo=overleaf&logoColor=white)
-![Zotero](https://img.shields.io/badge/Zotero-CC2936?logo=zotero&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+- An input gatekeeper checks each prompt before the model sees it, and an output firewall checks the reply before it reaches the user.
+- In our tests, the success rate of indirect prompt injection fell from 37.5% to 0%, with no retraining of the model.
+- Presented at ICSISCET 2026, to appear in Springer's Lecture Notes in Networks and Systems.
 
----
+## Publications
 
-## 🎯 Professional Experience
+All of these are joint work. Papers where I am the first author are marked.
 
-### **Embedded Systems Trainee** @ [Emertxe Information Technology](https://www.emertxe.com/) | Bengaluru, KA  
-_Mar 2025 – Jan 2026_  
-- 2 Weeks Linux, 3 Months Register‑level C, 1 Month C++, 2 Months DSA, 2 Months Microcontroller training with PIC simulations.  
-- Developed projects: AddressBook, MP3 Tag Reader‑Editor, LSB Steganography Tool, NumCraft CLI Tool, and 5+ more.
+**Published**
 
-### **Virtual Intern – Embedded Systems** @ [Microchip Technology Inc.](https://www.microchip.com/) | Remote  
-_Nov 2024 – Mar 2025_ · [Certificate](https://verify.skilljar.com/c/ink3ked288wi)  
-- Worked on Bluetooth Low Energy, 8‑bit microcontrollers, dsPIC motor control, and dual‑core Digital Signal Controllers.  
-- Completed 8 projects during the internship ([repo](https://github.com/rmokashi01?tab=repositories)).
+1. **Fuzzy Deep Learning Framework for Efficient Land Cover Classification and Change Detection in Urban Planning Using Satellite Imagery**<br>
+   6th International Conference on Intelligent Technologies (CONIT 2026), IEEE Xplore, Scopus-indexed. 96.4% accuracy on EuroSAT. [DOI](https://doi.org/10.1109/CONIT69683.2026.11620656)
+2. **Food Waste to Fertilizer: A Systematic Review of Technology-Enabled Rapid Composting** (first author)<br>
+   The Indian Journal of Technical Education, vol. 48, special issue 2, December 2025. [Issue PDF, page 299](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf)
+3. **Bridging the Bench-to-Bedside Gap: External Validation and Refinement of a YOLO-Based System for Brain Tumor Diagnosis in Clinical Practice**<br>
+   The Indian Journal of Technical Education, vol. 48, special issue 2, December 2025. [Issue PDF, page 291](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf)
+4. **ML-Based Fertilizer Recommendation: Predicting Crop Response and Optimizing Fertilizer Type & Dosage with Machine Learning**<br>
+   The Indian Journal of Technical Education, vol. 48, special issue 2, December 2025. [Issue PDF, page 1](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf) · [Code](https://github.com/rmokashi01/fertilizer-yield-optimization)
+5. **Enhancing Railway Line Safety and Accessibility using Machine Learning-based Image Processing**<br>
+   GRENZE International Journal of Engineering and Technology, vol. 11, issue 2, 2025, Scopus-indexed. [Abstract](https://thegrenze.com/abstract/journal/6180) · [Code](https://github.com/rmokashi01/iot-ml-railway-crossing-automation)
 
-### **Robotics & Embedded Intern** @ [e‑Yantra, IIT Bombay](https://www.e-yantra.org/) | Remote  
-_Oct 2023 – Nov 2024_ · [Certificate](https://www.linkedin.com/posts/rehan-mokashi-7b32472a2_felicitation-day-activity-7192437274767167488-0Kcp)  
-- Mentored 50+ students in robotics and embedded basics through workshops.  
-- Secured **Top 10 Rank in India** in IIT Bombay hackathon (project: Hospital Helper Robot).
+**Presented, publication in process**
 
-### **IoT Developer Intern** @ [Bolt IoT](https://www.boltiot.com/) | Bengaluru, KA  
-_Aug 2023 – Oct 2023_ · [Certificate](https://www.linkedin.com/posts/rehan-mokashi-7b32472a2_assured-internship-offer-letterbolt-iot-activity-7163650922349256705-VNdO)  
-- Integrated ML with IoT for data logging, threshold alerts, and cloud dashboards.  
-- Validated sensor accuracy and improved reliability across diverse conditions.
+6. **A Multi-Domain Feature Extraction Pipeline for Characterizing Respiratory Rhythm from Real Physiological Signals: Implementation on the BIDMC Dataset**<br>
+   5th Congress on Smart Computing Technologies (CSCT 2026), NIT Sikkim. To appear in Springer Smart Innovation, Systems and Technologies.
+7. **An Intelligent Hybrid CNN–Fuzzy Framework for Time-Efficient Cloud-Shadow Detection and Land-Cover Classification in Shadow-Affected Sentinel-2 Satellite Data**<br>
+   3rd International Conference on Advent Trends in Computational Intelligence and Communication Technologies (ICATCICT 2026), Dubai, hybrid. To be published by Springer.
+8. **Defense in Depth for Self-Hosted Large Language Models: A Retraining-Free Input Gatekeeper and Output Firewall Against Prompt Injection**<br>
+   8th International Conference on Sustainable and Innovative Solutions for Current Challenges in Engineering and Technology (ICSISCET 2026), MITS Gwalior. To appear in Springer Lecture Notes in Networks and Systems.
+9. **Photoplethysmography-Based Stress Detection: A Pipeline-Oriented Review of Signal Quality, Multimodal Fusion, and Cross-Subject Generalization** (first author)<br>
+   5th International Conference on Networking, Communication and Computing Technology (NCCT-2026), Hinweis Research.
+10. **Predictive Framework for Early Multi-Disease Screening in Smart Healthcare Ecosystem** (first author, Best Research Paper Award)<br>
+    International Conference on Recent Trends in Engineering and Technology (ICRTET 2026), D. Y. Patil College of Engineering and Technology, Kolhapur. [Paper](https://github.com/rmokashi01/Smart-Healthcare-Multi-Disease-Prediction)
+11. **Machine Learning-Based Prediction of Nanofluid Thermophysical Properties and Heat Transfer Performance**<br>
+    International Conference on Recent Trends in Engineering and Technology (ICRTET 2026), D. Y. Patil College of Engineering and Technology, Kolhapur. [Draft](https://drive.google.com/file/d/1hMFBPAtqhbDFnwYw2lLsDsmX707lZZQD/view)
 
-### **Software Developer Intern** @ Domain Computers | Sangli, MH  
-_May 2023 – Jul 2023_ · [Certificate](https://drive.google.com/file/d/1qWd22NhAbygOrFYyfOUW7uEAk2IHa-mK/view)  
-- Built web modules using Flask, HTML/CSS/JS, and MySQL; optimised database queries.  
-- Assisted with UI development and deployment activities.
+## Projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [Railway crossing automation](https://github.com/rmokashi01/iot-ml-railway-crossing-automation) | A Raspberry Pi watches the track through a camera, detects trains and moves the crossing gates with servos | Python, TensorFlow Lite, OpenCV |
+| [Fertilizer and yield optimization](https://github.com/rmokashi01/fertilizer-yield-optimization) | Predicts crop yield, then finds the most profitable fertilizer and dose for each plot. R² of 0.874 on Western Maharashtra farm data in the paper; the repository runs on a synthetic sample | Python, LightGBM |
+| [AI vision on AMB82-Mini](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_embeddedai-computervision-genai-ugcPost-7390663654351966208-CpkU/) | One button press takes a photo and shows a written description of the scene on a small display | C++, Arduino, Gemini Vision API |
+| [NumCraft](https://github.com/rmokashi01/numcraft-cli-tool-c) | Teaches number systems in the terminal, with quizzes, base conversion, two's complement and bitwise operations | C |
+| [LSB steganography](https://github.com/rmokashi01/lsb-steganography-c) | Hides a text file inside a BMP image and extracts it again | C |
+| [MP3 tag reader and editor](https://github.com/rmokashi01/mp3-tag-reader-editor-c) | Reads and edits ID3v2.3 tags, with a dry-run mode that previews changes | C |
+| [Advanced algorithms lab](https://github.com/rmokashi01/ADSA-LAB-CS2111) | 15 experiments, from skip lists and maximum flow to string matching and Huffman coding | C |
 
-## 🗂️ Featured Projects
+## Experience
 
-### 🌾 [ML-Based Fertilizer Recommendation](https://github.com/rmokashi01/fertilizer-yield-optimization.git)
-Built a LightGBM model to predict crop yield from soil nutrients & weather data – **R² = 0.874** on Maharashtra dataset.  
-`Python` `LightGBM` `Machine Learning` `Agriculture`
+| Period | Role |
+|---|---|
+| Aug 2026 – present | **Teaching Assistant**, Department of Information Technology, GCE Karad. Lab sessions and lab manuals for programming, cloud computing and makers space |
+| Jun – Jul 2026 | **Research Intern**, School of Computer Science and Engineering, RV University, Bengaluru. LLM security |
+| Mar 2025 – Apr 2026 | **Embedded Systems Trainee**, Emertxe, Bengaluru. Linux, advanced C, data structures, C++, microcontrollers and embedded Linux on ARM ([certificate](https://certificate.emertxe.com/?id=25008_030)) |
+| Nov 2024 – Mar 2025 | **Virtual Intern, Embedded Systems**, Microchip Technology. BLE, 8-bit microcontrollers and dsPIC motor control |
+| Oct 2023 – Nov 2024 | **Robotics and Embedded Intern**, e-Yantra, IIT Bombay. Helped run the e-Yantra lab at ADCET, held workshops and mentored 50+ students |
+| Aug – Oct 2023 | **IoT Intern**, Bolt IoT. Sensor logging, threshold alerts and cloud integration |
+| May – Jul 2023 | **Software Intern**, Domain Computers, Sangli. Web modules in Flask and MySQL |
 
-### 👁️ [AI Vision System on AMB82-Mini (Embedded + GenAI)](https://www.linkedin.com/posts/rehan-mokashi-7b32472a2_embeddedai-computervision-genai-activity-7390665288255561729-uHxv)
-Integrated Google Gemini Vision API for real‑time image description; implemented WiFi cloud inference with custom C++ firmware.  
-`C++` `ESP32` `Gemini API` `Edge AI`
+## Education
 
-### 🚆 [Railway Crossing Automation](https://drive.google.com/file/d/1VjxroAEGgH6zmxXc7MwPPcZQ-af5qMlD/view?usp=drive_link) | [Alt Link](https://drive.google.com/file/d/1ti6ghPsxuVgYhF3X2Q0_REw-ziL1FBmZ/view?usp=drive_link)
-Automated railway gate system using Raspberry Pi, YOLOv8, ESP32, and MQTT alerts for remote monitoring.  
-`Python` `YOLOv8` `IoT` `Raspberry Pi` `MQTT`
+- **M.Tech, Computer Science and Engineering**, Government College of Engineering, Karad, 2025 – 2027 (expected). CGPA 8.93
+- **B.Tech, CSE (IoT and Cyber Security including Blockchain Technology)**, Annasaheb Dange College of Engineering and Technology, Ashta, 2022 – 2025. CGPA 8.84
+- **Diploma, Computer Engineering**, Sant Gajanan Maharaj Rural Polytechnic, Mahagaon, 2019 – 2022. 83.20%
+- **NPTEL courses, IIT Madras:** Introduction to Large Language Models; Research Methodology (Elite)
 
-### 🔢 [NumCraft – Number Systems CLI Tool](https://github.com/rmokashi01/numcraft-cli-tool-c)
-Interactive CLI for number system conversions and binary arithmetic.  
-`C` `CLI` `Bitwise Operations` `Educational Tool`
+## Awards and service
 
-### 🌐 [International Conference Website – GCE Karad](https://www.iccetac.in/)
-Developed & deployed a full‑stack conference management site on AWS with registration and event data handling.  
-`HTML` `CSS` `JS` `Node.js` `AWS`
+- **Best Research Paper Award**, ICRTET 2026, for the multi-disease screening framework ([post](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_icrtet-dyp-2026-activity-7425789791105097728-FwyH))
+- **Best Research Paper Award 2024**, Vision for Viksit Bharat, Bharatiya Shikshan Mandal and IIM Jammu, for "Transforming Railway Platforms with IoT Integrations" ([post](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_felicitating-activity-7264145446606901248-7PNK))
+- **Top 10 in India**, e-Yantra Lab Setup Initiative hackathon, IIT Bombay, 2024, with the Hospital Helper Robot ([certificate](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_certificates-activity-7192426559159308288-fQlW))
+- **First prize, poster presentation**, Cyber YouthCon 2025, GCE Karad, on detecting deepfake video and audio
+- **Reviewer**, Asian Journal of Advanced Research and Reports
+- **Resource person** for a 15-day workshop on C programming and AI tools, Sanjeevan Engineering and Technology Institute, Panhala
 
----
+## Skills
 
-## 📚 Publications & Research Articles
+**Languages**<br>
+![C](https://img.shields.io/badge/C-24292f?logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-24292f?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-24292f?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-24292f?logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292f?logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292f?logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-24292f?logo=mysql&logoColor=white)
 
-| Publication | Links |
-|-------------|-------|
-| **Enhancing Railway Line Safety** – ML‑based image processing for obstacle detection (GRENZE IJET) | [Paper](https://thegrenze.com/index.php?display=page&view=journalabstract&absid=6345&id=8) |
-| **ML‑Based Fertilizer Recommendation** – Predictive model for crop response (ICCETAC - IEEE) | [Paper](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf) |
-| **Nanofluid Properties Prediction** – ML for thermophysical properties (ICRTET - IEEE) *Under process* | [PDF](https://drive.google.com/file/d/1hMFBPAtqhbDFnwYw2lLsDsmX707lZZQD/view?usp=drive_link) |
-| **Smart Healthcare Ecosystem** – IoT‑based multi‑disease screening framework (ICRTET - IEEE) *Under publication* | [PDF](https://drive.google.com/file/d/1y59HUjuqCCxZculZyrD4VJEKdGM_Ey8W/view?usp=drive_link) |
-| **Food Waste to Fertilizer** – Review of rapid composting technologies (ICCETAC - IEEE) | [Paper](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf) |
-| **Bridging Bench‑to‑Bedside Gap** – YOLO‑based brain tumor diagnosis (ICRTET - IEEE) | [Paper](https://www.ijteonline.in/assets/uploads/issue_pdf/1771004264.pdf) |
+**Machine learning and signals**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-24292f?logo=pytorch&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-24292f?logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-24292f?logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-24292f?logo=numpy&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-24292f?logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-24292f?logo=ultralytics&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-24292f?logo=ollama&logoColor=white)
 
----
+**Embedded and IoT**<br>
+![STM32](https://img.shields.io/badge/STM32-24292f?logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-24292f?logo=espressif&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-24292f?logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-24292f?logo=arduino&logoColor=white)
+![PIC and dsPIC](https://img.shields.io/badge/PIC_and_dsPIC-24292f)
+![BLE](https://img.shields.io/badge/BLE-24292f?logo=bluetooth&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-24292f?logo=mqtt&logoColor=white)
 
-## 🏆 Achievements & Awards
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-24292f?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-24292f?logo=linux&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-24292f?logo=latex&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-24292f?logo=streamlit&logoColor=white)
 
-- 🥇 **Best Research Paper Award** at ICRTET 2026 (DYP Group) – [Certificate](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_icrtet-dyp-2026-activity-7425789791105097728-FwyH)
-- 🥇 **Best Research Paper Award** at VIVIBHA IIM Jammu – [Certificate](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_felicitating-activity-7264145446606901248-7PNK)
-- 🏅 **Top 10 Rank in India** – Hackathon conducted by IIT Bombay – [Certificate](https://www.linkedin.com/posts/rehan-i-mokashi-7b32472a2_certificates-activity-7192426559159308288-fQlW)
+## Contact
 
----
-
-## 🎓 Education
-
-| Degree | Institute | Duration | Performance |
-|--------|-----------|----------|-------------|
-| **M.Tech** in Computer Science & Engineering | Government College of Engineering, Karad | Sept 2025 – Aug 2027 | SPI (Sem1): 9.2/10 |
-| **B.Tech** in CSE (IoT & Cyber Security) | Annasaheb Dange College of Engineering & Technology, Ashta | Oct 2022 – July 2025 | CGPA: 8.84/10 (A+) |
-| **Diploma** in Computer Engineering | Sant Gajanan Maharaj Rural Polytechnic, Mahagaon | Oct 2022 – July 2025 | 83.20% (A+) |
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rmokashi01&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rmokashi01&theme=default&hide_border=true&layout=compact&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rmokashi01&theme=default&hide_border=true" alt="GitHub Streak" />
-</p>
-
-## 💻 LeetCode Progress
-
-<p align="center">
-  <a href="https://leetcode.com/u/rmokashi01/">
-    <img src="https://leetcard.jacoblin.cool/rmokashi01?theme=light&font=Karma&ext=contest" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/rmokashi01/">Visit My LeetCode Profile</a>
-</p>
-
----
-
-## 📈 Skills Visualization
-
-```mermaid
-pie title Technical Focus Areas
-  "Embedded Systems & IoT" : 30
-  "C/C++ Development" : 20
-  "Machine Learning & AI" : 25
-  "Full‑Stack Development" : 15
-  "Technical Writing & Documentation" : 10
-```
-
----
-
-## 📬 Let's Connect
-
-I’m always open to research collaborations, embedded projects, or academic writing opportunities. Feel free to reach out!
-
-<p align="center">
-  <a href="mailto:rehanmokashi786@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/rehan-mokashi-7b32472a2/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/rmokashi01"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://rmokashi01.github.io/rehan-portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-</p>
-
----
-
-<p align="center">
-  <i>“Code is like humor. When you have to explain it, it’s bad.” – Cory House</i>
-</p>
-
+I am open to research collaborations on wearable sensing, biomedical signals and LLM security. The best way to reach me is [rehanmokashi786@gmail.com](mailto:rehanmokashi786@gmail.com).
